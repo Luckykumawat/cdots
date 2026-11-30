@@ -164,5 +164,22 @@
     "published": true,
     "sortOrder": 5,
     "menuDescription": "Smart study & work notes with AI"
+  },
+  {
+    "id": "product-ledger",
+    "name": "Ledger",
+    "icon": "₹",
+    "color": "green",
+    "category": "Productivity",
+    "tagline": "Know what's truly safe to spend.",
+    "description": "Personal money guide built around your salary cycle: track daily & personal expenses, EMIs (including family-paid EMIs), phone recharges, wishlist readiness, and weekly/monthly/custom spending reports.",
+    "details": "Ledger calculates your true Safe-to-Spend amount after setting aside upcoming EMIs and your optional emergency buffer. Log daily expenses, direct purchases, 1-tap phone recharges, and family-paid EMIs, check whether you can afford wishlist items right now, and review smart spending reports with Ask Dobal money guidance.",
+    "url": "https://ledger-seven-dun.vercel.app/",
+    "github": "https://github.com/dot-workspace/ledger",
+    "iconImage": "assets/ledger.svg",
+    "kind": "app",
+    "published": true,
+    "sortOrder": 6,
+    "menuDescription": "Personal expense, EMI & Safe-to-Spend guide"
   }
 ]
