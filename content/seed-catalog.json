@@ -346,5 +346,74 @@
     "published": true,
     "sortOrder": 6,
     "menuDescription": "Personal expense, EMI & Safe-to-Spend guide"
+  },
+  {
+    "id": "catalogue-export",
+    "slug": "catalogue-export",
+    "name": "Catalogue Export",
+    "kind": "software",
+    "category": "Business",
+    "tagline": "Your Sourcewiz catalogue, in Excel.",
+    "description": "Save product details and photo links to Excel from Chrome. Pause a long export and pick up at the next unsaved product.",
+    "details": "Open the extension in your signed-in Sourcewiz catalogue. The panel follows each product and keeps one row per database ID. Download a range or the full saved collection. This independent extension requires authorized Sourcewiz access.",
+    "menuDescription": "Sourcewiz to Excel for Chrome",
+    "iconImage": "assets/catalogue-export.svg",
+    "image": "assets/catalogue-export.png",
+    "url": "https://github.com/Luckykumawat/catalogue-export/releases/latest/download/catalogue-export.zip",
+    "github": "https://github.com/Luckykumawat/catalogue-export",
+    "status": "Chrome extension",
+    "published": true,
+    "sortOrder": 7,
+    "page": {
+      "headline": "Turn your Sourcewiz catalogue into an Excel workbook.",
+      "audience": "For teams managing product information in Sourcewiz on desktop Chrome.",
+      "benefits": [
+        {
+          "title": "Track every product",
+          "body": "See the current page, product ID and last saved position as the extension works."
+        },
+        {
+          "title": "Resume after a break",
+          "body": "Reopen the extension in the same Chrome profile and choose Resume. Completed records are skipped."
+        },
+        {
+          "title": "Keep photos together",
+          "body": "Each main product gets one row with additional image links in separate columns."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Download the ZIP",
+          "body": "Extract it into a folder you will keep. Review the code on GitHub before installing."
+        },
+        {
+          "title": "Load in desktop Chrome",
+          "body": "Open chrome://extensions, enable Developer mode and click Load unpacked. Choose the extracted folder containing manifest.json."
+        },
+        {
+          "title": "Open your catalogue",
+          "body": "Sign in to Sourcewiz, open All Products or Manage Products and select Catalogue Export in the Chrome Extensions menu. Start on page one or choose a page."
+        },
+        {
+          "title": "Save your workbook",
+          "body": "Keep the tab open. Select Range .xlsx for the current selection or All saved .xlsx for all saved products."
+        }
+      ],
+      "useCases": [],
+      "faqs": [
+        {
+          "title": "Is this a Chrome Web Store download?",
+          "body": "This is a manual ZIP download from GitHub. Managed browsers may restrict unpacked extensions."
+        },
+        {
+          "title": "Where is my data stored?",
+          "body": "Records stay in the Chrome profile. Back up your work and select Reset before switching accounts. Downloads are separate files."
+        },
+        {
+          "title": "What fields are available?",
+          "body": "The exporter reads English Sourcewiz pages. Field labels and image access vary by account. Check a sample before a large export."
+        }
+      ]
+    }
   }
 ]
